@@ -1,0 +1,645 @@
+{
+  "Fungal infection": {
+    "name": "Infeksi Jamur",
+    "category": "Dermatologi",
+    "severity": "Low",
+    "description": "Infeksi kulit yang disebabkan oleh jamur dermatofita. Umumnya terjadi pada area hangat dan lembab seperti lipatan kulit, selangkangan, dan antara jari kaki.",
+    "description_short": "Infeksi jamur pada kulit yang menyebabkan gatal dan ruam",
+    "common_symptoms": ["itching", "skin_rash", "nodal_skin_eruptions"],
+    "precautions": [
+      "Jaga kebersihan kulit dan area lipatan tubuh",
+      "Hindari berbagi handuk atau pakaian dengan orang lain",
+      "Gunakan pakaian yang longgar dan menyerap keringat",
+      "Konsultasikan dengan dokter untuk krim antijamur"
+    ],
+    "when_to_see_doctor": "Jika infeksi tidak membaik setelah 2 minggu penggunaan obat antijamur OTC",
+    "risk_factors": ["Kelembaban tinggi", "Sistem imun lemah", "Diabetes", "Obesitas"]
+  },
+  "Allergy": {
+    "name": "Alergi",
+    "category": "Imunologi",
+    "severity": "Medium",
+    "description": "Reaksi sistem kekebalan tubuh terhadap zat asing yang biasanya tidak berbahaya seperti serbuk sari, makanan, atau bulu hewan.",
+    "description_short": "Reaksi sistem imun terhadap alergen",
+    "common_symptoms": ["continuous_sneezing", "shivering", "chills", "watering_from_eyes"],
+    "precautions": [
+      "Identifikasi dan hindari pemicu alergi",
+      "Gunakan masker saat berada di luar ruangan",
+      "Jaga kebersihan rumah dari debu dan tungau",
+      "Konsumsi antihistamin sesuai anjuran dokter"
+    ],
+    "when_to_see_doctor": "Jika gejala alergi parah atau mengganggu aktivitas sehari-hari",
+    "risk_factors": ["Riwayat alergi keluarga", "Asma", "Usia anak-anak"]
+  },
+  "GERD": {
+    "name": "GERD (Gastroesophageal Reflux Disease)",
+    "category": "Pencernaan",
+    "severity": "Medium",
+    "description": "Penyakit asam lambung kronis dimana asam lambung naik ke kerongkongan, menyebabkan iritasi dan rasa tidak nyaman.",
+    "description_short": "Penyakit asam lambung kronis",
+    "common_symptoms": ["stomach_pain", "acidity", "ulcers_on_tongue", "vomiting", "cough", "chest_pain"],
+    "precautions": [
+      "Hindari makanan pedas, berlemak, dan asam",
+      "Makan dalam porsi kecil tapi sering",
+      "Jangan langsung berbaring setelah makan",
+      "Tinggikan kepala saat tidur",
+      "Hindari merokok dan alkohol"
+    ],
+    "when_to_see_doctor": "Jika gejala terjadi lebih dari 2 kali seminggu atau mengganggu tidur",
+    "risk_factors": ["Obesitas", "Kebiasaan makan tidak teratur", "Merokok", "Kehamilan"]
+  },
+  "Chronic cholestasis": {
+    "name": "Kolestasis Kronis",
+    "category": "Hati",
+    "severity": "High",
+    "description": "Kondisi dimana aliran empedu dari hati berkurang atau terhenti, menyebabkan penumpukan zat empedu dalam darah.",
+    "description_short": "Gangguan aliran empedu kronis",
+    "common_symptoms": ["itching", "vomiting", "yellowish_skin", "dark_urine", "loss_of_appetite"],
+    "precautions": [
+      "Segera konsultasi ke dokter spesialis hati",
+      "Hindari alkohol sepenuhnya",
+      "Jaga pola makan sehat rendah lemak",
+      "Monitor gejala kuning pada kulit dan mata"
+    ],
+    "when_to_see_doctor": "SEGERA - Jika kulit dan mata menguning",
+    "risk_factors": ["Penyakit hati", "Batu empedu", "Obat-obatan tertentu"]
+  },
+  "Drug Reaction": {
+    "name": "Reaksi Obat",
+    "category": "Imunologi",
+    "severity": "Medium",
+    "description": "Reaksi tubuh terhadap obat-obatan tertentu yang dapat menyebabkan efek samping seperti ruam, gatal, atau gejala lainnya.",
+    "description_short": "Reaksi negatif terhadap obat tertentu",
+    "common_symptoms": ["itching", "skin_rash", "stomach_pain", "burning_micturition", "spotting_urination"],
+    "precautions": [
+      "Hentikan penggunaan obat yang menyebabkan reaksi",
+      "Catat semua obat yang menyebabkan alergi",
+      "Informasikan ke dokter tentang alergi obat",
+      "Jangan self-medikasi tanpa konsultasi"
+    ],
+    "when_to_see_doctor": "Jika reaksi parah, sulit bernapas, atau bengkak pada wajah",
+    "risk_factors": ["Riwayat alergi", "Penggunaan obat jangka panjang"]
+  },
+  "Peptic ulcer disease": {
+    "name": "Tukak Lambung",
+    "category": "Pencernaan",
+    "severity": "Medium",
+    "description": "Luka terbuka yang berkembang pada lapisan dalam lambung atau bagian atas usus kecil, sering disebabkan oleh bakteri H. pylori atau penggunaan NSAID jangka panjang.",
+    "description_short": "Luka pada lambung atau usus halus",
+    "common_symptoms": ["loss_of_appetite", "abdominal_pain", "vomiting", "nausea", "stomach_pain"],
+    "precautions": [
+      "Hindari NSAID (ibuprofen, aspirin) berlebihan",
+      "Makan teratur dan hindari makanan pedas",
+      "Kelola stres dengan baik",
+      "Hindari alkohol dan merokok"
+    ],
+    "when_to_see_doctor": "Jika nyeri perut parah, muntah darah, atau tinja berdarah",
+    "risk_factors": ["Infeksi H. pylori", "NSAID", "Merokok", "Stres"]
+  },
+  "AIDS": {
+    "name": "AIDS (Acquired Immunodeficiency Syndrome)",
+    "category": "Infeksi",
+    "severity": "High",
+    "description": "Tahap akhir dari infeksi HIV dimana sistem kekebalan tubuh sangat lemah dan rentan terhadap infeksi oportunistik.",
+    "description_short": "Sindrom defisiensi imun akibat HIV",
+    "common_symptoms": ["muscle_wasting", "patches_in_throat", "high_fever", "extra_marital_contacts"],
+    "precautions": [
+      "Segera konsultasi ke dokter spesialis infeksi",
+      "Jalankan terapi antiretroviral (ARV) secara rutin",
+      "Jaga sistem imun dengan nutrisi baik",
+      "Gunakan proteksi saat berhubungan intim"
+    ],
+    "when_to_see_doctor": "SEGERA - Jika terdiagnosis HIV positif",
+    "risk_factors": ["Hubungan intim tidak aman", "Berbagi jarum suntik", "Transfusi darah terinfeksi"]
+  },
+  "Diabetes": {
+    "name": "Diabetes Mellitus",
+    "category": "Endokrin",
+    "severity": "High",
+    "description": "Penyakit kronis dimana tubuh tidak dapat memproduksi atau menggunakan insulin dengan baik, menyebabkan kadar gula darah tinggi.",
+    "description_short": "Penyakit gula darah tinggi kronis",
+    "common_symptoms": ["polyuria", "polyphagia", "fatigue", "weight_loss", "restlessness", "lethargy", "obesity"],
+    "precautions": [
+      "Monitor kadar gula darah secara rutin",
+      "Jaga pola makan rendah gula dan karbohidrat",
+      "Olahraga teratur minimal 30 menit/hari",
+      "Minum obat/insulin sesuai resep dokter"
+    ],
+    "when_to_see_doctor": "Jika gula darah tidak terkontrol atau ada gejala komplikasi",
+    "risk_factors": ["Obesitas", "Riwayat keluarga", "Usia >45 tahun", "Gaya hidup tidak aktif"]
+  },
+  "Gastroenteritis": {
+    "name": "Gastroenteritis",
+    "category": "Pencernaan",
+    "severity": "Medium",
+    "description": "Peradangan pada lambung dan usus yang menyebabkan diare, muntah, dan kram perut, sering disebabkan oleh infeksi virus atau bakteri.",
+    "description_short": "Radang lambung dan usus akibat infeksi",
+    "common_symptoms": ["vomiting", "sunken_eyes", "nausea", "diarrhoea", "stomach_pain"],
+    "precautions": [
+      "Jaga hidrasi dengan minum banyak cairan",
+      "Cuci tangan sebelum makan",
+      "Hindari makanan yang tidak bersih",
+      "Konsumsi oralit untuk mencegah dehidrasi"
+    ],
+    "when_to_see_doctor": "Jika diare >3 hari, dehidrasi parah, atau tinja berdarah",
+    "risk_factors": ["Makanan tidak higienis", "Sistem imun lemah", "Anak-anak"]
+  },
+  "Bronchial Asthma": {
+    "name": "Asma Bronkial",
+    "category": "Pernapasan",
+    "severity": "Medium",
+    "description": "Penyakit paru-paru kronis dimana saluran udara menyempit, menyebabkan sesak napas, mengi, dan batuk.",
+    "description_short": "Penyakit sesak napas kronis",
+    "common_symptoms": ["breathlessness", "cough", "fatigue", "family_history", "mucoid_sputum"],
+    "precautions": [
+      "Hindari pemicu asma (debu, asap, alergen)",
+      "Gunakan inhaler sesuai petunjuk dokter",
+      "Lakukan pemanasan sebelum olahraga",
+      "Monitor gejala dengan peak flow meter"
+    ],
+    "when_to_see_doctor": "Jika serangan asma sering terjadi atau inhaler tidak efektif",
+    "risk_factors": ["Alergi", "Riwayat keluarga", "Polusi udara", "Merokok"]
+  },
+  "Hypertension": {
+    "name": "Hipertensi",
+    "category": "Kardiovaskular",
+    "severity": "High",
+    "description": "Kondisi dimana tekanan darah secara kronis tinggi, dapat merusak pembuluh darah dan meningkatkan risiko penyakit jantung.",
+    "description_short": "Tekanan darah tinggi kronis",
+    "common_symptoms": ["headache", "chest_pain", "dizziness", "loss_of_balance", "lack_of_concentration"],
+    "precautions": [
+      "Monitor tekanan darah secara rutin",
+      "Kurangi asupan garam (<5g/hari)",
+      "Olahraga teratur",
+      "Kelola stres",
+      "Minum obat antihipertensi sesuai resep"
+    ],
+    "when_to_see_doctor": "Jika tekanan darah >140/90 mmHg secara konsisten",
+    "risk_factors": ["Obesitas", "Riwayat keluarga", "Usia lanjut", "Gaya hidup tidak sehat"]
+  },
+  "Migraine": {
+    "name": "Migrain",
+    "category": "Neurologis",
+    "severity": "Medium",
+    "description": "Sakit kepala berdenyut yang biasanya terjadi pada satu sisi kepala, sering disertai mual, muntah, dan sensitivitas terhadap cahaya.",
+    "description_short": "Sakit kepala berdenyut yang kambuhan",
+    "common_symptoms": ["headache", "nausea", "blurred_and_distorted_vision", "excessive_hunger", "stiff_neck"],
+    "precautions": [
+      "Identifikasi dan hindari pemicu migrain",
+      "Istirahat di ruangan gelap dan tenang",
+      "Kelola stres dengan relaksasi",
+      "Minum obat migrain saat serangan pertama"
+    ],
+    "when_to_see_doctor": "Jika migrain terjadi >4 kali/bulan atau sangat parah",
+    "risk_factors": ["Riwayat keluarga", "Gender wanita", "Stres", "Hormon"]
+  },
+  "Cervical spondylosis": {
+    "name": "Spondilosis Servikal",
+    "category": "Muskuloskeletal",
+    "severity": "Medium",
+    "description": "Degenerasi tulang belakang leher yang menyebabkan nyeri leher, kekakuan, dan kadang kesemutan pada lengan.",
+    "description_short": "Degenerasi tulang leher",
+    "common_symptoms": ["back_pain", "weakness_in_limbs", "neck_pain", "dizziness"],
+    "precautions": [
+      "Jaga postur tubuh yang baik",
+      "Hindari menunduk terlalu lama",
+      "Lakukan peregangan leher secara rutin",
+      "Gunakan bantal yang mendukung leher"
+    ],
+    "when_to_see_doctor": "Jika nyeri parah, mati rasa, atau kelemahan pada lengan",
+    "risk_factors": ["Usia lanjut", "Postur buruk", "Cedera leher sebelumnya"]
+  },
+  "Paralysis (brain hemorrhage)": {
+    "name": "Kelumpuhan (Pendarahan Otak)",
+    "category": "Neurologis",
+    "severity": "High",
+    "description": "Kehilangan fungsi otot yang disebabkan oleh pendarahan di otak, memerlukan penanganan medis segera.",
+    "description_short": "Kelumpuhan akibat pendarahan otak",
+    "common_symptoms": ["weakness_of_one_body_side", "altered_sensorium", "lack_of_concentration", "headache"],
+    "precautions": [
+      "SEGERA KE RUMAH SAKIT jika ada gejala stroke",
+      "Kontrol tekanan darah secara rutin",
+      "Hindari merokok dan alkohol",
+      "Olahraga teratur dan makan sehat"
+    ],
+    "when_to_see_doctor": "EMERGENCY - Segera panggil ambulans",
+    "risk_factors": ["Hipertensi", "Aneurisma", "Gangguan pembekuan darah"]
+  },
+  "Jaundice": {
+    "name": "Penyakit Kuning (Jaundice)",
+    "category": "Hati",
+    "severity": "High",
+    "description": "Kondisi dimana kulit dan mata menguning karena peningkatan bilirubin dalam darah, sering menandakan gangguan hati.",
+    "description_short": "Kulit dan mata menguning akibat gangguan hati",
+    "common_symptoms": ["itching", "vomiting", "fatigue", "weight_loss", "high_fever", "yellowish_skin", "dark_urine"],
+    "precautions": [
+      "Segera konsultasi ke dokter",
+      "Istirahat total",
+      "Perbanyak minum air putih",
+      "Hindari makanan berlemak",
+      "Monitor warna kulit dan mata"
+    ],
+    "when_to_see_doctor": "SEGERA - Jika kulit dan mata menguning",
+    "risk_factors": ["Hepatitis", "Batu empedu", "Alkohol", "Obat-obatan"]
+  },
+  "Malaria": {
+    "name": "Malaria",
+    "category": "Infeksi",
+    "severity": "High",
+    "description": "Penyakit yang ditularkan melalui gigitan nyamuk Anopheles yang terinfeksi parasit Plasmodium.",
+    "description_short": "Penyakit akibat gigitan nyamuk malaria",
+    "common_symptoms": ["chills", "headache", "high_fever", "nausea", "vomiting", "diarrhoea"],
+    "precautions": [
+      "Gunakan kelambu saat tidur",
+      "Pakai obat anti nyamuk",
+      "Gunakan pakaian lengan panjang",
+      "Segera berobat jika ada gejala"
+    ],
+    "when_to_see_doctor": "SEGERA - Jika demam tinggi setelah berkunjung ke area malaria",
+    "risk_factors": ["Tinggal di area endemik", "Musim hujan", "Tidak pakai pelindung nyamuk"]
+  },
+  "Chicken pox": {
+    "name": "Cacar Air",
+    "category": "Infeksi",
+    "severity": "Medium",
+    "description": "Infeksi virus varicella-zoster yang menyebabkan ruam gatal dengan lepuhan berisi cairan di seluruh tubuh.",
+    "description_short": "Infeksi virus dengan ruam dan lepuhan",
+    "common_symptoms": ["itching", "skin_rash", "fatigue", "lethargy", "headache", "high_fever", "red_spots_over_body"],
+    "precautions": [
+      "Isolasi untuk mencegah penularan",
+      "Jangan menggaruk lepuhan",
+      "Jaga kebersihan kulit",
+      "Konsumsi obat pereda gatal"
+    ],
+    "when_to_see_doctor": "Jika demam >4 hari atau lepuhan terinfeksi bakteri",
+    "risk_factors": ["Belum vaksinasi", "Kontak dengan penderita", "Sistem imun lemah"]
+  },
+  "Dengue": {
+    "name": "Demam Berdarah Dengue",
+    "category": "Infeksi",
+    "severity": "High",
+    "description": "Infeksi virus yang ditularkan oleh nyamuk Aedes aegypti, dapat menyebabkan demam tinggi dan penurunan trombosit.",
+    "description_short": "Demam tinggi akibat virus dengue",
+    "common_symptoms": ["high_fever", "headache", "nausea", "vomiting", "back_pain", "pain_behind_the_eyes", "muscle_pain", "joint_pain"],
+    "precautions": [
+      "Perbanyak minum cairan",
+      "Istirahat total",
+      "Monitor trombosit secara rutin",
+      "Hindari aspirin/ibuprofen (gunakan paracetamol)"
+    ],
+    "when_to_see_doctor": "SEGERA - Jika ada tanda pendarahan atau syok",
+    "risk_factors": ["Area endemik dengue", "Musim hujan", "Gigitan nyamuk Aedes"]
+  },
+  "Typhoid": {
+    "name": "Tifus (Typhoid)",
+    "category": "Infeksi",
+    "severity": "Medium",
+    "description": "Infeksi bakteri Salmonella typhi yang menyebar melalui makanan dan air yang terkontaminasi.",
+    "description_short": "Infeksi bakteri Salmonella typhi",
+    "common_symptoms": ["high_fever", "headache", "nausea", "vomiting", "stomach_pain", "diarrhoea", "constipation"],
+    "precautions": [
+      "Jaga kebersihan makanan dan minuman",
+      "Cuci tangan sebelum makan",
+      "Habiskan antibiotik sesuai resep",
+      "Istirahat cukup"
+    ],
+    "when_to_see_doctor": "Jika demam >3 hari atau ada darah pada tinja",
+    "risk_factors": ["Makanan tidak higienis", "Area dengan sanitasi buruk"]
+  },
+  "Hepatitis A": {
+    "name": "Hepatitis A",
+    "category": "Hati",
+    "severity": "Medium",
+    "description": "Infeksi hati akut yang disebabkan oleh virus Hepatitis A, menular melalui makanan/minuman yang terkontaminasi.",
+    "description_short": "Infeksi hati virus tipe A",
+    "common_symptoms": ["yellowish_skin", "dark_urine", "nausea", "vomiting", "loss_of_appetite", "abdominal_pain"],
+    "precautions": [
+      "Istirahat total",
+      "Hindari alkohol",
+      "Jaga kebersihan makanan",
+      "Vaksinasi untuk pencegahan"
+    ],
+    "when_to_see_doctor": "Jika gejala kuning atau nyeri perut kanan atas",
+    "risk_factors": ["Makanan terkontaminasi", "Sanitasi buruk", "Belum vaksinasi"]
+  },
+  "Hepatitis B": {
+    "name": "Hepatitis B",
+    "category": "Hati",
+    "severity": "High",
+    "description": "Infeksi hati yang disebabkan oleh virus Hepatitis B, menular melalui darah, hubungan intim, atau dari ibu ke bayi.",
+    "description_short": "Infeksi hati virus tipe B",
+    "common_symptoms": ["yellowish_skin", "dark_urine", "fatigue", "loss_of_appetite", "nausea", "abdominal_pain"],
+    "precautions": [
+      "Segera konsultasi ke dokter spesialis hati",
+      "Hindari berbagi jarum suntik",
+      "Gunakan proteksi saat berhubungan intim",
+      "Vaksinasi untuk pencegahan"
+    ],
+    "when_to_see_doctor": "Jika terdiagnosis hepatitis B positif",
+    "risk_factors": ["Hubungan intim tidak aman", "Berbagi jarum suntik", "Transfusi darah"]
+  },
+  "Hepatitis C": {
+    "name": "Hepatitis C",
+    "category": "Hati",
+    "severity": "High",
+    "description": "Infeksi hati kronis yang disebabkan oleh virus Hepatitis C, sering tidak bergejala sampai tahap lanjut.",
+    "description_short": "Infeksi hati virus tipe C",
+    "common_symptoms": ["yellowish_skin", "fatigue", "loss_of_appetite", "nausea", "abdominal_pain"],
+    "precautions": [
+      "Segera konsultasi ke dokter",
+      "Hindari alkohol sepenuhnya",
+      "Jalankan terapi antiviral",
+      "Monitor fungsi hati secara rutin"
+    ],
+    "when_to_see_doctor": "Jika terdiagnosis hepatitis C positif",
+    "risk_factors": ["Transfusi darah sebelum 1992", "Berbagi jarum suntik", "Tato tidak steril"]
+  },
+  "Hepatitis D": {
+    "name": "Hepatitis D",
+    "category": "Hati",
+    "severity": "High",
+    "description": "Infeksi hati yang hanya terjadi pada orang yang sudah terinfeksi Hepatitis B (ko-infeksi).",
+    "description_short": "Infeksi hati virus tipe D (ko-infeksi dengan B)",
+    "common_symptoms": ["yellowish_skin", "dark_urine", "fatigue", "loss_of_appetite", "abdominal_pain"],
+    "precautions": [
+      "Segera konsultasi ke dokter spesialis",
+      "Vaksinasi Hepatitis B untuk pencegahan",
+      "Hindari alkohol",
+      "Monitor fungsi hati"
+    ],
+    "when_to_see_doctor": "Jika sudah hepatitis B dan ada gejala memburuk",
+    "risk_factors": ["Sudah terinfeksi Hepatitis B", "Hubungan intim tidak aman"]
+  },
+  "Hepatitis E": {
+    "name": "Hepatitis E",
+    "category": "Hati",
+    "severity": "Medium",
+    "description": "Infeksi hati akut yang menular melalui air yang terkontaminasi, berbahaya terutama untuk ibu hamil.",
+    "description_short": "Infeksi hati virus tipe E",
+    "common_symptoms": ["yellowish_skin", "dark_urine", "nausea", "vomiting", "loss_of_appetite", "fever"],
+    "precautions": [
+      "Jaga kebersihan air minum",
+      "Hindari alkohol",
+      "Istirahat cukup",
+      "Ibu hamil harus segera ke dokter"
+    ],
+    "when_to_see_doctor": "SEGERA untuk ibu hamil, jika gejala kuning",
+    "risk_factors": ["Air terkontaminasi", "Ibu hamil", "Area endemik"]
+  },
+  "Alcoholic hepatitis": {
+    "name": "Hepatitis Alkoholik",
+    "category": "Hati",
+    "severity": "High",
+    "description": "Peradangan hati yang disebabkan oleh konsumsi alkohol berlebihan dalam jangka panjang.",
+    "description_short": "Peradangan hati akibat alkohol",
+    "common_symptoms": ["yellowish_skin", "abdominal_pain", "vomiting", "loss_of_appetite", "diarrhoea", "fatigue"],
+    "precautions": [
+      "HENTIKAN konsumsi alkohol sepenuhnya",
+      "Segera konsultasi ke dokter",
+      "Nutrisi yang baik",
+      "Monitor fungsi hati"
+    ],
+    "when_to_see_doctor": "SEGERA - Jika ada gejala kuning dan riwayat alkohol",
+    "risk_factors": ["Konsumsi alkohol berlebihan", "Malnutrisi", "Riwayat keluarga"]
+  },
+  "Tuberculosis": {
+    "name": "Tuberkulosis (TBC)",
+    "category": "Pernapasan",
+    "severity": "High",
+    "description": "Infeksi bakteri Mycobacterium tuberculosis yang terutama menyerang paru-paru, menular melalui udara.",
+    "description_short": "Infeksi bakteri pada paru-paru",
+    "common_symptoms": ["cough", "high_fever", "fatigue", "loss_of_appetite", "weight_loss", "sweating", "chest_pain"],
+    "precautions": [
+      "Minum obat TBC secara rutin selama 6-9 bulan",
+      "Gunakan masker untuk mencegah penularan",
+      "Jaga ventilasi ruangan",
+      "Nutrisi yang baik untuk meningkatkan imun"
+    ],
+    "when_to_see_doctor": "Jika batuk >3 minggu, batuk berdarah, atau demam lama",
+    "risk_factors": ["Kontak dengan penderita", "Sistem imun lemah", "Area padat penduduk"]
+  },
+  "Common Cold": {
+    "name": "Pilek Biasa",
+    "category": "Pernapasan",
+    "severity": "Low",
+    "description": "Infeksi virus ringan pada saluran pernapasan atas yang umumnya sembuh sendiri dalam 7-10 hari.",
+    "description_short": "Infeksi saluran pernapasan atas ringan",
+    "common_symptoms": ["continuous_sneezing", "chills", "fatigue", "cough", "high_fever", "headache", "swelled_lymph_nodes"],
+    "precautions": [
+      "Istirahat yang cukup",
+      "Perbanyak minum air hangat",
+      "Konsumsi vitamin C",
+      "Cuci tangan secara rutin"
+    ],
+    "when_to_see_doctor": "Jika gejala >10 hari atau demam tinggi",
+    "risk_factors": ["Kontak dengan penderita", "Musim hujan", "Sistem imun lemah"]
+  },
+  "Pneumonia": {
+    "name": "Pneumonia",
+    "category": "Pernapasan",
+    "severity": "High",
+    "description": "Infeksi yang menyebabkan peradangan pada kantong udara di salah satu atau kedua paru-paru.",
+    "description_short": "Infeksi paru-paru yang serius",
+    "common_symptoms": ["cough", "high_fever", "breathlessness", "fast_heart_rate", "chest_pain", "fatigue"],
+    "precautions": [
+      "Segera konsultasi ke dokter",
+      "Minum antibiotik sesuai resep",
+      "Istirahat total",
+      "Perbanyak minum cairan"
+    ],
+    "when_to_see_doctor": "SEGERA - Jika sulit bernapas atau demam tinggi",
+    "risk_factors": ["Usia lanjut", "Anak-anak", "Sistem imun lemah", "Perokok"]
+  },
+  "Dimorphic hemmorhoids(piles)": {
+    "name": "Wasir (Ambeien)",
+    "category": "Pencernaan",
+    "severity": "Medium",
+    "description": "Pembengkakan dan peradangan pada pembuluh darah di rektum atau anus yang dapat menyebabkan rasa sakit dan pendarahan.",
+    "description_short": "Pembengkakan pembuluh darah di anus",
+    "common_symptoms": ["constipation", "pain_during_bowel_movements", "irritation_in_anus", "bloody_stool"],
+    "precautions": [
+      "Konsumsi makanan tinggi serat",
+      "Minum banyak air putih",
+      "Hindari mengedan saat BAB",
+      "Jangan duduk terlalu lama di toilet"
+    ],
+    "when_to_see_doctor": "Jika ada pendarahan rektal atau nyeri hebat",
+    "risk_factors": ["Konstipasi kronis", "Kehamilan", "Obesitas", "Duduk terlalu lama"]
+  },
+  "Heart attack": {
+    "name": "Serangan Jantung",
+    "category": "Kardiovaskular",
+    "severity": "High",
+    "description": "Kondisi darurat dimana aliran darah ke jantung tersumbat, memerlukan penanganan medis SEGERA.",
+    "description_short": "EMERGENCY - Sumbatan aliran darah ke jantung",
+    "common_symptoms": ["chest_pain", "breathlessness", "sweating", "nausea", "vomiting", "fatigue"],
+    "precautions": [
+      "PANGGIL AMBULANS SEGERA (119)",
+      "Baringkan pasien dalam posisi nyaman",
+      "Longgarkan pakaian yang ketat",
+      "Jangan biarkan pasien sendirian"
+    ],
+    "when_to_see_doctor": "EMERGENCY - SEGERA KE RUMAH SAKIT",
+    "risk_factors": ["Hipertensi", "Kolesterol tinggi", "Merokok", "Diabetes", "Obesitas"]
+  },
+  "Varicose veins": {
+    "name": "Varises (Varicose Veins)",
+    "category": "Kardiovaskular",
+    "severity": "Low",
+    "description": "Pelebaran dan pembengkakan pembuluh darah vena yang biasanya terjadi di kaki.",
+    "description_short": "Pembengkakan pembuluh darah vena di kaki",
+    "common_symptoms": ["fatigue", "cramps", "bruising", "obesity", "swollen_legs"],
+    "precautions": [
+      "Hindari berdiri atau duduk terlalu lama",
+      "Tinggikan kaki saat istirahat",
+      "Gunakan stoking kompresi",
+      "Olahraga rutin untuk melancarkan peredaran darah"
+    ],
+    "when_to_see_doctor": "Jika varises nyeri atau berubah warna",
+    "risk_factors": ["Berdiri terlalu lama", "Kehamilan", "Obesitas", "Riwayat keluarga"]
+  },
+  "Hypothyroidism": {
+    "name": "Hipotiroidisme",
+    "category": "Endokrin",
+    "severity": "Medium",
+    "description": "Kondisi dimana kelenjar tiroid tidak menghasilkan hormon tiroid yang cukup, memperlambat metabolisme tubuh.",
+    "description_short": "Kekurangan hormon tiroid",
+    "common_symptoms": ["fatigue", "weight_gain", "depression", "cold_intolerance", "constipation", "dry_skin"],
+    "precautions": [
+      "Minum obat pengganti tiroid rutin",
+      "Monitor kadar TSH secara berkala",
+      "Konsumsi makanan tinggi yodium",
+      "Konsultasi rutin ke dokter endokrin"
+    ],
+    "when_to_see_doctor": "Jika gejala mengganggu atau kadar TSH tidak stabil",
+    "risk_factors": ["Gender wanita", "Usia >60 tahun", "Riwayat keluarga", "Autoimun"]
+  },
+  "Hyperthyroidism": {
+    "name": "Hipertiroidisme",
+    "category": "Endokrin",
+    "severity": "Medium",
+    "description": "Kondisi dimana kelenjar tiroid terlalu aktif menghasilkan hormon tiroid, mempercepat metabolisme tubuh.",
+    "description_short": "Kelebihan hormon tiroid",
+    "common_symptoms": ["fatigue", "weight_loss", "restlessness", "sweating", "heat_intolerance", "palpitations", "mood_swings"],
+    "precautions": [
+      "Minum obat antitiroid sesuai resep",
+      "Hindari makanan tinggi yodium berlebihan",
+      "Monitor jantung secara rutin",
+      "Kelola stres"
+    ],
+    "when_to_see_doctor": "Jika jantung berdebar kencang atau penurunan berat badan drastis",
+    "risk_factors": ["Gender wanita", "Riwayat keluarga", "Stres", "Penyakit Graves"]
+  },
+  "Hypoglycemia": {
+    "name": "Hipoglikemia",
+    "category": "Endokrin",
+    "severity": "Medium",
+    "description": "Kondisi dimana kadar gula darah turun di bawah normal (<70 mg/dL), dapat menyebabkan pusing dan lemas.",
+    "description_short": "Kadar gula darah terlalu rendah",
+    "common_symptoms": ["fatigue", "headache", "sweating", "irritability", "blurred_and_distorted_vision", "palpitations"],
+    "precautions": [
+      "Konsumsi makanan/minuman manis segera",
+      "Makan teratur setiap 3-4 jam",
+      "Bawa selalu permen atau glukosa tablet",
+      "Monitor gula darah rutin"
+    ],
+    "when_to_see_doctor": "Jika sering hipoglikemia atau sampai pingsan",
+    "risk_factors": ["Diabetes", "Puasa", "Olahraga berlebihan", "Obat diabetes"]
+  },
+  "Osteoarthristis": {
+    "name": "Osteoartritis",
+    "category": "Muskuloskeletal",
+    "severity": "Medium",
+    "description": "Jenis arthritis paling umum yang terjadi ketika tulang rawan sendi aus seiring waktu.",
+    "description_short": "Peradangan sendi akibat penuaan",
+    "common_symptoms": ["joint_pain", "swollen_joints", "stiff_neck"],
+    "precautions": [
+      "Jaga berat badan ideal",
+      "Olahraga ringan seperti renang atau jalan kaki",
+      "Hindari aktivitas yang membebani sendi",
+      "Konsumsi suplemen glukosamin jika perlu"
+    ],
+    "when_to_see_doctor": "Jika nyeri sendi mengganggu aktivitas sehari-hari",
+    "risk_factors": ["Usia lanjut", "Obesitas", "Cedera sendi sebelumnya", "Riwayat keluarga"]
+  },
+  "Arthritis": {
+    "name": "Artritis",
+    "category": "Muskuloskeletal",
+    "severity": "Medium",
+    "description": "Peradangan pada satu atau lebih sendi yang menyebabkan nyeri dan kaku, bisa bersifat kronis.",
+    "description_short": "Peradangan sendi kronis",
+    "common_symptoms": ["joint_pain", "swollen_joints", "muscle_weakness", "stiff_neck"],
+    "precautions": [
+      "Olahraga ringan untuk menjaga fleksibilitas",
+      "Kompres hangat atau dingin pada sendi nyeri",
+      "Konsumsi obat anti-inflamasi sesuai resep",
+      "Jaga berat badan ideal"
+    ],
+    "when_to_see_doctor": "Jika sendi bengkak, merah, atau panas",
+    "risk_factors": ["Riwayat keluarga", "Usia", "Gender wanita", "Autoimun"]
+  },
+  "(vertigo) Paroymsal Positional Vertigo": {
+    "name": "Vertigo",
+    "category": "Neurologis",
+    "severity": "Medium",
+    "description": "Sensasi berputar yang membuat penderitanya merasa seolah-olah lingkungan sekitar berputar atau bergerak.",
+    "description_short": "Sensasi berputar yang kambuhan",
+    "common_symptoms": ["vomiting", "headache", "loss_of_balance", "spinning_movements", "unsteadiness"],
+    "precautions": [
+      "Hindari gerakan kepala tiba-tiba",
+      "Bangun perlahan dari posisi tidur",
+      "Hindari mengemudi saat vertigo",
+      "Latihan keseimbangan"
+    ],
+    "when_to_see_doctor": "Jika vertigo disertai sakit kepala hebat atau gangguan pendengaran",
+    "risk_factors": ["Usia lanjut", "Cedera kepala", "Infeksi telinga", "Migrain"]
+  },
+  "Acne": {
+    "name": "Jerawat (Acne)",
+    "category": "Dermatologi",
+    "severity": "Low",
+    "description": "Kondisi kulit yang terjadi ketika folikel rambut tersumbat oleh minyak dan sel kulit mati.",
+    "description_short": "Masalah kulit akibat folikel tersumbat",
+    "common_symptoms": ["skin_rash", "pus_filled_pimples", "blackheads", "scurring"],
+    "precautions": [
+      "Cuci muka 2 kali sehari",
+      "Jangan memencet jerawat",
+      "Gunakan produk non-comedogenic",
+      "Jaga kebersihan wajah dan rambut"
+    ],
+    "when_to_see_doctor": "Jika jerawat parah, nyeri, atau meninggalkan bekas",
+    "risk_factors": ["Hormon", "Stres", "Genetik", "Kosmetik"]
+  },
+  "Psoriasis": {
+    "name": "Psoriasis",
+    "category": "Dermatologi",
+    "severity": "Medium",
+    "description": "Penyakit kulit autoimun kronis yang menyebabkan percepatan pergantian sel kulit, menghasilkan sisik tebal berwarna perak.",
+    "description_short": "Penyakit kulit autoimun kronis",
+    "common_symptoms": ["skin_rash", "joint_pain", "skin_peeling", "silver_like_dusting", "small_dents_in_nails"],
+    "precautions": [
+      "Gunakan pelembab secara rutin",
+      "Hindari stres",
+      "Paparan sinar matahari secukupnya",
+      "Hindari alkohol dan merokok"
+    ],
+    "when_to_see_doctor": "Jika psoriasis meluas atau mengganggu aktivitas",
+    "risk_factors": ["Riwayat keluarga", "Stres", "Infeksi", "Obesitas"]
+  },
+  "Impetigo": {
+    "name": "Impetigo",
+    "category": "Dermatologi",
+    "severity": "Low",
+    "description": "Infeksi bakteri pada kulit yang sangat menular, umumnya terjadi pada anak-anak, ditandai dengan luka berkerak kuning.",
+    "description_short": "Infeksi bakteri kulit yang menular",
+    "common_symptoms": ["skin_rash", "high_fever", "blister", "red_sore_around_nose", "yellow_crust_ooze"],
+    "precautions": [
+      "Jaga kebersihan kulit",
+      "Jangan berbagi handuk atau pakaian",
+      "Gunakan antibiotik salep sesuai resep",
+      "Cuci tangan rutin"
+    ],
+    "when_to_see_doctor": "Jika impetigo tidak membaik setelah 3 hari pengobatan",
+    "risk_factors": ["Anak-anak", "Kebersihan buruk", "Cuaca lembab", "Luka pada kulit"]
+  }
+}

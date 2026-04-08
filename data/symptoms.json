@@ -1,0 +1,662 @@
+{
+  "symptoms": [
+    {
+      "key": "itching",
+      "name": "Gatal-gatal",
+      "category": "Kulit"
+    },
+    {
+      "key": "skin_rash",
+      "name": "Ruam Kulit",
+      "category": "Kulit"
+    },
+    {
+      "key": "nodal_skin_eruptions",
+      "name": "Bintil di Kulit",
+      "category": "Kulit"
+    },
+    {
+      "key": "continuous_sneezing",
+      "name": "Bersin Berterusan",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "shivering",
+      "name": "Menggigil",
+      "category": "Umum"
+    },
+    {
+      "key": "chills",
+      "name": "Rasa Dingin",
+      "category": "Umum"
+    },
+    {
+      "key": "joint_pain",
+      "name": "Nyeri Sendi",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "stomach_pain",
+      "name": "Nyeri Perut",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "acidity",
+      "name": "Asam Lambung",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "ulcers_on_tongue",
+      "name": "Sariawan",
+      "category": "Mulut"
+    },
+    {
+      "key": "muscle_wasting",
+      "name": "Penyusutan Otot",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "patches_in_throat",
+      "name": "Bercak di Tenggorokan",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "high_fever",
+      "name": "Demam Tinggi",
+      "category": "Umum"
+    },
+    {
+      "key": "extra_marital_contacts",
+      "name": "Kontak di Luar Nikah",
+      "category": "Risk Factor"
+    },
+    {
+      "key": "polyuria",
+      "name": "Sering Buang Air Kecil",
+      "category": "Urinary"
+    },
+    {
+      "key": "polyphagia",
+      "name": "Lapar Berlebihan",
+      "category": "Umum"
+    },
+    {
+      "key": "fatigue",
+      "name": "Kelelahan",
+      "category": "Umum"
+    },
+    {
+      "key": "weight_loss",
+      "name": "Penurunan Berat Badan",
+      "category": "Umum"
+    },
+    {
+      "key": "restlessness",
+      "name": "Gelisah",
+      "category": "Umum"
+    },
+    {
+      "key": "lethargy",
+      "name": "Lesu",
+      "category": "Umum"
+    },
+    {
+      "key": "obesity",
+      "name": "Obesitas",
+      "category": "Risk Factor"
+    },
+    {
+      "key": "sunken_eyes",
+      "name": "Mata Cekung",
+      "category": "Umum"
+    },
+    {
+      "key": "nausea",
+      "name": "Mual",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "diarrhoea",
+      "name": "Diare",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "breathlessness",
+      "name": "Sesak Napas",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "cough",
+      "name": "Batuk",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "family_history",
+      "name": "Riwayat Keluarga",
+      "category": "Risk Factor"
+    },
+    {
+      "key": "mucoid_sputum",
+      "name": "Dahak Kental",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "headache",
+      "name": "Sakit Kepala",
+      "category": "Neurologis"
+    },
+    {
+      "key": "chest_pain",
+      "name": "Nyeri Dada",
+      "category": "Kardiovaskular"
+    },
+    {
+      "key": "dizziness",
+      "name": "Pusing",
+      "category": "Neurologis"
+    },
+    {
+      "key": "loss_of_balance",
+      "name": "Kehilangan Keseimbangan",
+      "category": "Neurologis"
+    },
+    {
+      "key": "lack_of_concentration",
+      "name": "Sulit Konsentrasi",
+      "category": "Neurologis"
+    },
+    {
+      "key": "blurred_and_distorted_vision",
+      "name": "Penglihatan Buram",
+      "category": "Penglihatan"
+    },
+    {
+      "key": "excessive_hunger",
+      "name": "Sangat Lapar",
+      "category": "Umum"
+    },
+    {
+      "key": "stiff_neck",
+      "name": "Leher Kaku",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "back_pain",
+      "name": "Nyeri Punggung",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "weakness_in_limbs",
+      "name": "Kelemahan Anggota Tubuh",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "neck_pain",
+      "name": "Nyeri Leher",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "weakness_of_one_body_side",
+      "name": "Kelemahan Satu Sisi Tubuh",
+      "category": "Neurologis"
+    },
+    {
+      "key": "altered_sensorium",
+      "name": "Perubahan Kesadaran",
+      "category": "Neurologis"
+    },
+    {
+      "key": "yellowish_skin",
+      "name": "Kulit Menguning",
+      "category": "Kulit"
+    },
+    {
+      "key": "dark_urine",
+      "name": "Air Seni Gelap",
+      "category": "Urinary"
+    },
+    {
+      "key": "loss_of_appetite",
+      "name": "Kehilangan Nafsu Makan",
+      "category": "Umum"
+    },
+    {
+      "key": "pain_behind_the_eyes",
+      "name": "Nyeri di Belakang Mata",
+      "category": "Penglihatan"
+    },
+    {
+      "key": "muscle_pain",
+      "name": "Nyeri Otot",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "constipation",
+      "name": "Sembelit",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "toxic_look_(typhos)",
+      "name": "Tampilan Toksik (Tifus)",
+      "category": "Umum"
+    },
+    {
+      "key": "belly_pain",
+      "name": "Nyeri Perut",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "yellowing_of_eyes",
+      "name": "Mata Menguning",
+      "category": "Penglihatan"
+    },
+    {
+      "key": "burning_micturition",
+      "name": "Rasa Panas saat BAK",
+      "category": "Urinary"
+    },
+    {
+      "key": "spotting_urination",
+      "name": "Bercak Darah saat BAK",
+      "category": "Urinary"
+    },
+    {
+      "key": "passage_of_gases",
+      "name": "Sering Kentut",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "internal_itching",
+      "name": "Gatal Internal",
+      "category": "Umum"
+    },
+    {
+      "key": "indigestion",
+      "name": "Gangguan Pencernaan",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "dehydration",
+      "name": "Dehidrasi",
+      "category": "Umum"
+    },
+    {
+      "key": "yellow_urine",
+      "name": "Air Seni Kuning",
+      "category": "Urinary"
+    },
+    {
+      "key": "yellowish_eye",
+      "name": "Mata Kekuningan",
+      "category": "Penglihatan"
+    },
+    {
+      "key": "malaise",
+      "name": "Rasa Tidak Enak Badan",
+      "category": "Umum"
+    },
+    {
+      "key": "swollen_extremeties",
+      "name": "Pembengkakan Ekstremitas",
+      "category": "Umum"
+    },
+    {
+      "key": "swollen_blood_vessels",
+      "name": "Pembuluh Darah Bengkak",
+      "category": "Kardiovaskular"
+    },
+    {
+      "key": "puffy_face_and_eyes",
+      "name": "Wajah dan Mata Bengkak",
+      "category": "Umum"
+    },
+    {
+      "key": "enlarged_thyroid",
+      "name": "Pembesaran Tiroid",
+      "category": "Endokrin"
+    },
+    {
+      "key": "brittle_nails",
+      "name": "Kuku Rapuh",
+      "category": "Kulit"
+    },
+    {
+      "key": "swollen_legs",
+      "name": "Kaki Bengkak",
+      "category": "Umum"
+    },
+    {
+      "key": "abnormal_menstruation",
+      "name": "Menstruasi Tidak Normal",
+      "category": "Reproduksi"
+    },
+    {
+      "key": "dischromic_patches",
+      "name": "Bercak Perubahan Warna",
+      "category": "Kulit"
+    },
+    {
+      "key": "watering_from_eyes",
+      "name": "Mata Berair",
+      "category": "Penglihatan"
+    },
+    {
+      "key": "increased_appetite",
+      "name": "Nafsu Makan Meningkat",
+      "category": "Umum"
+    },
+    {
+      "key": "drying_and_tingling_lips",
+      "name": "Bibir Kering dan Kesemutan",
+      "category": "Kulit"
+    },
+    {
+      "key": "slurred_speech",
+      "name": "Bicara Pelo",
+      "category": "Neurologis"
+    },
+    {
+      "key": "knee_pain",
+      "name": "Nyeri Lutut",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "hip_joint_pain",
+      "name": "Nyeri Sendi Pinggul",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "swelling_joints",
+      "name": "Sendi Bengkak",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "painful_walking",
+      "name": "Sakit saat Berjalan",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "movement_stiffness",
+      "name": "Gerakan Kaku",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "cramps",
+      "name": "Kram",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "bruising",
+      "name": "Memar",
+      "category": "Kulit"
+    },
+    {
+      "key": "swelling_of_stomach",
+      "name": "Perut Kembung",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "swelled_lymph_nodes",
+      "name": "Kelenjar Getah Bening Bengkak",
+      "category": "Umum"
+    },
+    {
+      "key": "throat_irritation",
+      "name": "Iritasi Tenggorokan",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "redness_of_eyes",
+      "name": "Mata Merah",
+      "category": "Penglihatan"
+    },
+    {
+      "key": "sinus_pressure",
+      "name": "Tekanan pada Sinus",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "runny_nose",
+      "name": "Pilek",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "congestion",
+      "name": "Hidung Tersumbat",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "harsh_sounding_breath",
+      "name": "Napas Berbunyi",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "persistent_cough",
+      "name": "Batuk Berterusan",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "shortness_of_breath",
+      "name": "Napass Pendek",
+      "category": "Pernapasan"
+    },
+    {
+      "key": "sweating",
+      "name": "Berkeringat",
+      "category": "Umum"
+    },
+    {
+      "key": "fast_heart_rate",
+      "name": "Denyut Jantung Cepat",
+      "category": "Kardiovaskular"
+    },
+    {
+      "key": "weight_gain",
+      "name": "Penambahan Berat Badan",
+      "category": "Umum"
+    },
+    {
+      "key": "cold_intolerance",
+      "name": "Tidak Tahan Dingin",
+      "category": "Umum"
+    },
+    {
+      "key": "heat_intolerance",
+      "name": "Tidak Tahan Panas",
+      "category": "Umum"
+    },
+    {
+      "key": "palpitations",
+      "name": "Jantung Berdebar",
+      "category": "Kardiovaskular"
+    },
+    {
+      "key": "mood_swings",
+      "name": "Perubahan Mood",
+      "category": "Psikologis"
+    },
+    {
+      "key": "anxiety",
+      "name": "Kecemasan",
+      "category": "Psikologis"
+    },
+    {
+      "key": "irritability",
+      "name": "Mudah Tersinggung",
+      "category": "Psikologis"
+    },
+    {
+      "key": "depression",
+      "name": "Depresi",
+      "category": "Psikologis"
+    },
+    {
+      "key": "bladder_discomfort",
+      "name": "Ketidaknyamanan Kandung Kemih",
+      "category": "Urinary"
+    },
+    {
+      "key": "foul_smell_of_urine",
+      "name": "Bau Air Seni Menyengat",
+      "category": "Urinary"
+    },
+    {
+      "key": "continuous_feel_of_urine",
+      "name": "Rasa Ingin BAK Terus",
+      "category": "Urinary"
+    },
+    {
+      "key": "pain_in_anal_region",
+      "name": "Nyeri di Area Anus",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "bloody_stool",
+      "name": "Darah pada Tinja",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "irritation_in_anus",
+      "name": "Iritasi di Anus",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "pus_filled_pimples",
+      "name": "Jerawat Berisi Nanah",
+      "category": "Kulit"
+    },
+    {
+      "key": "blackheads",
+      "name": "Komedo",
+      "category": "Kulit"
+    },
+    {
+      "key": "scurring",
+      "name": "Kerak Kulit",
+      "category": "Kulit"
+    },
+    {
+      "key": "skin_peeling",
+      "name": "Kulit Mengelupas",
+      "category": "Kulit"
+    },
+    {
+      "key": "silver_like_dusting",
+      "name": "Sisik Perak",
+      "category": "Kulit"
+    },
+    {
+      "key": "small_dents_in_nails",
+      "name": "Lekukan Kecil pada Kuku",
+      "category": "Kulit"
+    },
+    {
+      "key": "inflammatory_nails",
+      "name": "Kuku Meradang",
+      "category": "Kulit"
+    },
+    {
+      "key": "blister",
+      "name": "Lepuhan",
+      "category": "Kulit"
+    },
+    {
+      "key": "red_sore_around_nose",
+      "name": "Luka Merah di Sekitar Hidung",
+      "category": "Kulit"
+    },
+    {
+      "key": "yellow_crust_ooze",
+      "name": "Kerak Kuning Berair",
+      "category": "Kulit"
+    },
+    {
+      "key": "abdominal_pain",
+      "name": "Nyeri Abdomen",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "vomiting",
+      "name": "Muntah",
+      "category": "Pencernaan"
+    },
+    {
+      "key": "intense_thirst",
+      "name": "Rasa Haus Hebat",
+      "category": "Umum"
+    },
+    {
+      "key": "dirty_walls_of_vagina",
+      "name": "Dinding Vagina Kotor",
+      "category": "Reproduksi"
+    },
+    {
+      "key": "pelvic_pain",
+      "name": "Nyeri Panggul",
+      "category": "Reproduksi"
+    },
+    {
+      "key": "burning_in_eyes",
+      "name": "Rasa Panas di Mata",
+      "category": "Penglihatan"
+    },
+    {
+      "key": "seeing_air",
+      "name": "Melihat Udara (Halusinasi)",
+      "category": "Neurologis"
+    },
+    {
+      "key": "spinning_movements",
+      "name": "Perasaan Berputar",
+      "category": "Neurologis"
+    },
+    {
+      "key": "unsteadiness",
+      "name": "Rasa Tidak Stabil",
+      "category": "Neurologis"
+    },
+    {
+      "key": "muscle_weakness",
+      "name": "Kelemahan Otot",
+      "category": "Muskuloskeletal"
+    },
+    {
+      "key": "acute_liver_failure",
+      "name": "Gagal Hati Akut",
+      "category": "Hati"
+    },
+    {
+      "key": "fluid_overload",
+      "name": "Kelebihan Cairan",
+      "category": "Umum"
+    },
+    {
+      "key": "history_of_alcohol consumption",
+      "name": "Riwayat Konsumsi Alkohol",
+      "category": "Risk Factor"
+    },
+    {
+      "key": "blood_in_sputum",
+      "name": "Dahak Berdarah",
+      "category": "Pernapasan"
+    }
+  ],
+  "total": 128,
+  "categories": [
+    "Kulit",
+    "Pernapasan",
+    "Umum",
+    "Muskuloskeletal",
+    "Pencernaan",
+    "Mulut",
+    "Urinary",
+    "Risk Factor",
+    "Kardiovaskular",
+    "Neurologis",
+    "Penglihatan",
+    "Endokrin",
+    "Reproduksi",
+    "Psikologis",
+    "Hati"
+  ]
+}
